@@ -1,0 +1,6 @@
+@article{lin2026splatteleportvr,
+  title={SplatTeleportVR: Content-Anchored Teleportation for Immersive 3D Gaussian Splatting Environments},
+  author={Lin, Tianfang and McGinity, Matthew and Gumhold, Stefan},
+  year={2026},
+  publisher={The Eurographics Association}
+}
